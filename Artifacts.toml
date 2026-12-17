@@ -1,0 +1,8 @@
+[[KosmicKrisp]]
+arch = "aarch64"
+git-tree-sha1 = "bf74b60aab4199a5a42134b5dc0730ae6f9e1e0f"
+os = "macos"
+
+    [[KosmicKrisp.download]]
+    sha256 = "2e62620e97d11188da97c5aea8d6bbfd3264ee2fa5c66778cb13656e3d8467db"
+    url = "https://github.com/JuliaBinaryWrappers/KosmicKrisp_jll.jl/releases/download/KosmicKrisp-v26.3.1+0/KosmicKrisp.v26.3.1.aarch64-apple-darwin.tar.gz"

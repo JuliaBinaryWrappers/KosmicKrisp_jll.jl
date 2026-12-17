@@ -1,0 +1,16 @@
+version = "26.3.1+0"
+name = "KosmicKrisp_jll"
+uuid = "8049adb9-1768-5633-99c5-0bd7095698a6"
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+Zlib_jll = "83775a58-1f1d-513f-b197-d71354ab007a"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+
+[compat]
+Libdl = "< 0.0.1, 1"
+julia = "1.10"
+JLLWrappers = "1.7.0"
+Zlib_jll = "1.2.12"
+Artifacts = "< 0.0.1, 1"
